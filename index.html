@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#173b5e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<link rel="icon" type="image/png" href="./icons/icon-192.png">
+<link rel="stylesheet" href="./styles.css">
+<title>Repaso</title>
+<script src="./app.js" defer></script>
+</head>
+<body>
+<header class="topbar"><div class="brand"><span class="logo">✓</span><strong>Repaso</strong></div><span id="status" class="status">Local</span></header>
+<main id="content" tabindex="-1"></main>
+<nav class="tabs" aria-label="Navegación principal">
+<button data-tab="home" class="active" aria-current="page"><span aria-hidden="true">◫</span>Practicar</button>
+<button data-tab="timeline"><span aria-hidden="true">▦</span>Cronología</button>
+<button data-tab="progress"><span aria-hidden="true">▤</span>Progreso</button>
+</nav>
+<input hidden type="file" id="import-file" accept="application/json,.json">
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Activa JavaScript para usar Repaso.</noscript>
+</body>
+</html>
